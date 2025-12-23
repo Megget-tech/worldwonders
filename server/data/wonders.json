@@ -1,0 +1,844 @@
+{
+  "wonders": [
+    {
+      "id": 1,
+      "name": "Eiffeltornet",
+      "nameEn": "Eiffel Tower",
+      "description": "Ett ikoniskt järntorn i Paris",
+      "image": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=800",
+      "lat": 48.8584,
+      "lng": 2.2945,
+      "continent": "Europa",
+      "country": "Frankrike",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilket år invigdes Eiffeltornet?",
+          "answers": ["1887", "1889", "1891", "1895"],
+          "correct": 1
+        },
+        {
+          "question": "Hur högt är Eiffeltornet (inklusive antenn)?",
+          "answers": ["300m", "324m", "350m", "275m"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Frihetsgudinnan",
+      "nameEn": "Statue of Liberty",
+      "description": "En kolossal neoklassisk skulptur i New York",
+      "image": "https://images.unsplash.com/photo-1569098644584-210bcd375b59?w=800",
+      "lat": 40.6892,
+      "lng": -74.0445,
+      "continent": "Nordamerika",
+      "country": "USA",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilket land skänkte Frihetsgudinnan till USA?",
+          "answers": ["England", "Frankrike", "Spanien", "Italien"],
+          "correct": 1
+        },
+        {
+          "question": "Vilket år invigdes statyn?",
+          "answers": ["1876", "1886", "1896", "1906"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Taj Mahal",
+      "nameEn": "Taj Mahal",
+      "description": "Ett vitt marmormausoleum i Agra",
+      "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800",
+      "lat": 27.1751,
+      "lng": 78.0421,
+      "continent": "Asien",
+      "country": "Indien",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Vem lät bygga Taj Mahal?",
+          "answers": ["Shah Jahan", "Akbar", "Aurangzeb", "Babur"],
+          "correct": 0
+        },
+        {
+          "question": "Till minne av vem byggdes Taj Mahal?",
+          "answers": ["Hans mor", "Hans hustru", "Hans dotter", "Hans syster"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Kinesiska muren",
+      "nameEn": "Great Wall of China",
+      "description": "En massiv försvarsanläggning i norra Kina",
+      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800",
+      "lat": 40.4319,
+      "lng": 116.5704,
+      "continent": "Asien",
+      "country": "Kina",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Ungefär hur lång är Kinesiska muren?",
+          "answers": ["5000 km", "13000 km", "21000 km", "30000 km"],
+          "correct": 2
+        },
+        {
+          "question": "Vilket dynastis tid påbörjades huvudbyggnationen?",
+          "answers": ["Han", "Tang", "Ming", "Qing"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Colosseum",
+      "nameEn": "Colosseum",
+      "description": "En antik amfiteater i Rom",
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800",
+      "lat": 41.8902,
+      "lng": 12.4922,
+      "continent": "Europa",
+      "country": "Italien",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilket år började byggandet av Colosseum?",
+          "answers": ["70 e.Kr", "72 e.Kr", "80 e.Kr", "100 e.Kr"],
+          "correct": 1
+        },
+        {
+          "question": "Hur många åskådare kunde Colosseum rymma?",
+          "answers": ["30000", "50000", "80000", "100000"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Machu Picchu",
+      "nameEn": "Machu Picchu",
+      "description": "En forntida Inkastad i Peru",
+      "image": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800",
+      "lat": -13.1631,
+      "lng": -72.5450,
+      "continent": "Sydamerika",
+      "country": "Peru",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "På vilken höjd ligger Machu Picchu?",
+          "answers": ["1800m", "2430m", "3200m", "4100m"],
+          "correct": 1
+        },
+        {
+          "question": "När 'återupptäcktes' Machu Picchu av västvärlden?",
+          "answers": ["1867", "1891", "1911", "1925"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Petra",
+      "nameEn": "Petra",
+      "description": "En historisk stad utskuren i klippor i Jordanien",
+      "image": "https://images.unsplash.com/photo-1591993393591-0f8d7f88a57e?w=800",
+      "lat": 30.3285,
+      "lng": 35.4444,
+      "continent": "Asien",
+      "country": "Jordanien",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Vilket folk grundade Petra?",
+          "answers": ["Romare", "Nabatéer", "Egyptier", "Fenicier"],
+          "correct": 1
+        },
+        {
+          "question": "Vad kallas det mest kända monumentet i Petra?",
+          "answers": ["Skattkammaren", "Templet", "Palatset", "Graven"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Christ the Redeemer",
+      "nameEn": "Christ the Redeemer",
+      "description": "En kolossal Kristusstaty i Rio de Janeiro",
+      "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800",
+      "lat": -22.9519,
+      "lng": -43.2105,
+      "continent": "Sydamerika",
+      "country": "Brasilien",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilket år invigdes statyn?",
+          "answers": ["1921", "1926", "1931", "1936"],
+          "correct": 2
+        },
+        {
+          "question": "Hur hög är statyn (inklusive piedestal)?",
+          "answers": ["30m", "38m", "45m", "52m"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Chichen Itza",
+      "nameEn": "Chichen Itza",
+      "description": "En Maya-stad med pyramid i Mexiko",
+      "image": "https://images.unsplash.com/photo-1518638150340-f706e86654de?w=800",
+      "lat": 20.6843,
+      "lng": -88.5678,
+      "continent": "Nordamerika",
+      "country": "Mexiko",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Vad heter den mest kända pyramiden i Chichen Itza?",
+          "answers": ["El Castillo", "La Pirámide", "El Templo", "La Torre"],
+          "correct": 0
+        },
+        {
+          "question": "Vilken civilisation byggde Chichen Itza?",
+          "answers": ["Azteker", "Inkas", "Mayaer", "Olmeker"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Stonehenge",
+      "nameEn": "Stonehenge",
+      "description": "Ett förhistoriskt stenmonument i England",
+      "image": "https://images.unsplash.com/photo-1599833975787-5d9f0937bc26?w=800",
+      "lat": 51.1789,
+      "lng": -1.8262,
+      "continent": "Europa",
+      "country": "England",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Ungefär när började byggandet av Stonehenge?",
+          "answers": ["1000 f.Kr", "3000 f.Kr", "5000 f.Kr", "7000 f.Kr"],
+          "correct": 1
+        },
+        {
+          "question": "Hur mycket väger den största stenen?",
+          "answers": ["10 ton", "25 ton", "50 ton", "75 ton"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Angkor Wat",
+      "nameEn": "Angkor Wat",
+      "description": "Ett massivt tempelkomplex i Kambodja",
+      "image": "https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?w=800",
+      "lat": 13.4125,
+      "lng": 103.8670,
+      "continent": "Asien",
+      "country": "Kambodja",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "På 1100-talet, vilken gud byggdes Angkor Wat för?",
+          "answers": ["Buddha", "Shiva", "Vishnu", "Brahma"],
+          "correct": 2
+        },
+        {
+          "question": "Hur stor area täcker tempelkomplexet?",
+          "answers": ["82 hektar", "162 hektar", "262 hektar", "362 hektar"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Pyramiderna i Giza",
+      "nameEn": "Pyramids of Giza",
+      "description": "De gamla egyptiska pyramiderna nära Kairo",
+      "image": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?w=800",
+      "lat": 29.9792,
+      "lng": 31.1342,
+      "continent": "Afrika",
+      "country": "Egypten",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilken farao byggde den största pyramiden?",
+          "answers": ["Tutankhamun", "Ramses II", "Khufu", "Khafre"],
+          "correct": 2
+        },
+        {
+          "question": "Ungefär hur många stenblockar användes till Khufus pyramid?",
+          "answers": ["500000", "1,3 miljoner", "2,3 miljoner", "5 miljoner"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Akropolis",
+      "nameEn": "Acropolis of Athens",
+      "description": "En antik citadell i Aten",
+      "image": "https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=800",
+      "lat": 37.9715,
+      "lng": 23.7257,
+      "continent": "Europa",
+      "country": "Grekland",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Vilket är det mest kända templet på Akropolis?",
+          "answers": ["Parthenon", "Erechtheion", "Tempel av Athena Nike", "Propylaea"],
+          "correct": 0
+        },
+        {
+          "question": "Vilken gudinna ägnades Parthenon?",
+          "answers": ["Hera", "Aphrodite", "Athena", "Artemis"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Mont Saint-Michel",
+      "nameEn": "Mont Saint-Michel",
+      "description": "Ett klosterberg på en tidvattenö i Frankrike",
+      "image": "https://images.unsplash.com/photo-1583079424262-1e7d1bf1e5d9?w=800",
+      "lat": 48.6361,
+      "lng": -1.5115,
+      "continent": "Europa",
+      "country": "Frankrike",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "När grundades klostret på Mont Saint-Michel?",
+          "answers": ["708", "966", "1204", "1350"],
+          "correct": 1
+        },
+        {
+          "question": "Hur hög är tidvattensskillnaden omkring ön?",
+          "answers": ["5m", "9m", "15m", "20m"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Sagrada Familia",
+      "nameEn": "Sagrada Familia",
+      "description": "En påbörjad basilika av Antoni Gaudí i Barcelona",
+      "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800",
+      "lat": 41.4036,
+      "lng": 2.1744,
+      "continent": "Europa",
+      "country": "Spanien",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Vilket år påbörjades byggandet?",
+          "answers": ["1852", "1882", "1912", "1926"],
+          "correct": 1
+        },
+        {
+          "question": "Vem var den ursprungliga arkitekten?",
+          "answers": ["Antoni Gaudí", "Francisco de Paula", "Joan Martorell", "Josep Vilaseca"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Big Ben",
+      "nameEn": "Big Ben",
+      "description": "Ett ikoniskt klocktorn i London",
+      "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800",
+      "lat": 51.5007,
+      "lng": -0.1246,
+      "continent": "Europa",
+      "country": "England",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vad är Big Ben egentligen namnet på?",
+          "answers": ["Klocktornet", "Den stora klockan", "Hela byggnaden", "Urtavlan"],
+          "correct": 1
+        },
+        {
+          "question": "Hur högt är klocktornet?",
+          "answers": ["76m", "86m", "96m", "106m"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Sydney Opera House",
+      "nameEn": "Sydney Opera House",
+      "description": "Ett modernistiskt operahus med ikoniskt skal-tak",
+      "image": "https://images.unsplash.com/photo-1523059623039-a9ed027e7fad?w=800",
+      "lat": -33.8568,
+      "lng": 151.2153,
+      "continent": "Oceanien",
+      "country": "Australien",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vem designade Operahuset?",
+          "answers": ["Frank Lloyd Wright", "Jørn Utzon", "Le Corbusier", "Zaha Hadid"],
+          "correct": 1
+        },
+        {
+          "question": "Vilket år invigdes det?",
+          "answers": ["1959", "1966", "1973", "1980"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Burj Khalifa",
+      "nameEn": "Burj Khalifa",
+      "description": "Världens högsta byggnad i Dubai",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800",
+      "lat": 25.1972,
+      "lng": 55.2744,
+      "continent": "Asien",
+      "country": "Förenade Arabemiraten",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Hur hög är Burj Khalifa?",
+          "answers": ["728m", "828m", "928m", "1028m"],
+          "correct": 1
+        },
+        {
+          "question": "Hur många våningar har byggnaden?",
+          "answers": ["143", "163", "183", "203"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Neuschwanstein",
+      "nameEn": "Neuschwanstein Castle",
+      "description": "Ett romantiskt slott i de bayerska alperna",
+      "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=800",
+      "lat": 47.5576,
+      "lng": 10.7498,
+      "continent": "Europa",
+      "country": "Tyskland",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Vem lät bygga slottet?",
+          "answers": ["Ludvig I", "Ludvig II", "Ludvig III", "Wilhelm I"],
+          "correct": 1
+        },
+        {
+          "question": "Vilket slott inspirerade Disney till sitt slott?",
+          "answers": ["Ja, Neuschwanstein", "Nej, ett annat slott", "Versailles", "Windsor"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Golden Gate Bridge",
+      "nameEn": "Golden Gate Bridge",
+      "description": "En ikonisk hängbro i San Francisco",
+      "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800",
+      "lat": 37.8199,
+      "lng": -122.4783,
+      "continent": "Nordamerika",
+      "country": "USA",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilken färg har bron?",
+          "answers": ["Röd", "Orange (International Orange)", "Guld", "Brun"],
+          "correct": 1
+        },
+        {
+          "question": "Vilket år invigdes bron?",
+          "answers": ["1933", "1937", "1941", "1945"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Alhambra",
+      "nameEn": "Alhambra",
+      "description": "Ett mauriskt palatskomplex i Granada",
+      "image": "https://images.unsplash.com/photo-1583421346203-a0071cd4ea94?w=800",
+      "lat": 37.1761,
+      "lng": -3.5881,
+      "continent": "Europa",
+      "country": "Spanien",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Under vilken period byggdes huvuddelen?",
+          "answers": ["900-talet", "1100-talet", "1300-talet", "1500-talet"],
+          "correct": 2
+        },
+        {
+          "question": "Vad betyder 'Alhambra' ungefär?",
+          "answers": ["Den vita", "Den röda", "Den gyllene", "Den höga"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Moai-statyerna",
+      "nameEn": "Moai Statues",
+      "description": "Monumentala stenansikte på Påskön",
+      "image": "https://images.unsplash.com/photo-1590419690008-905895e8fe0d?w=800",
+      "lat": -27.1127,
+      "lng": -109.3497,
+      "continent": "Sydamerika",
+      "country": "Chile",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Ungefär hur många Moai finns det?",
+          "answers": ["300", "500", "900", "1500"],
+          "correct": 2
+        },
+        {
+          "question": "Vad är den genomsnittliga vikten?",
+          "answers": ["5 ton", "14 ton", "25 ton", "40 ton"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Hagia Sophia",
+      "nameEn": "Hagia Sophia",
+      "description": "En historisk basilika/moské i Istanbul",
+      "image": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800",
+      "lat": 41.0086,
+      "lng": 28.9802,
+      "continent": "Europa",
+      "country": "Turkiet",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Vilket år byggdes den ursprungliga byggnaden?",
+          "answers": ["337", "537", "737", "937"],
+          "correct": 1
+        },
+        {
+          "question": "Vad var byggnaden först?",
+          "answers": ["Moské", "Kyrka", "Palats", "Bibliotek"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Table Mountain",
+      "nameEn": "Table Mountain",
+      "description": "Ett platt berg med utsikt över Kapstaden",
+      "image": "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800",
+      "lat": -33.9628,
+      "lng": 18.4098,
+      "continent": "Afrika",
+      "country": "Sydafrika",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Hur högt är berget?",
+          "answers": ["854m", "1054m", "1254m", "1454m"],
+          "correct": 1
+        },
+        {
+          "question": "Vilket år öppnade linbanan?",
+          "answers": ["1899", "1929", "1959", "1989"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "CN Tower",
+      "nameEn": "CN Tower",
+      "description": "Ett ikoniskt kommunikationstorn i Toronto",
+      "image": "https://images.unsplash.com/photo-1517935706615-2717063c2225?w=800",
+      "lat": 43.6426,
+      "lng": -79.3871,
+      "continent": "Nordamerika",
+      "country": "Kanada",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Hur högt är tornet?",
+          "answers": ["453m", "503m", "553m", "603m"],
+          "correct": 2
+        },
+        {
+          "question": "Vilket år invigdes det?",
+          "answers": ["1969", "1973", "1976", "1980"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Forbidden City",
+      "nameEn": "Forbidden City",
+      "description": "Det kejserliga palatskomplexet i Peking",
+      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800",
+      "lat": 39.9163,
+      "lng": 116.3972,
+      "continent": "Asien",
+      "country": "Kina",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Hur många rum sägs palatset ha?",
+          "answers": ["4999", "7999", "9999", "12999"],
+          "correct": 2
+        },
+        {
+          "question": "Under vilken dynasti byggdes det?",
+          "answers": ["Tang", "Song", "Ming", "Qing"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Ayers Rock (Uluru)",
+      "nameEn": "Uluru",
+      "description": "Ett massivt sandstensmonument i Australiens röda öken",
+      "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800",
+      "lat": -25.3444,
+      "lng": 131.0369,
+      "continent": "Oceanien",
+      "country": "Australien",
+      "difficulty": "medium",
+      "questions": [
+        {
+          "question": "Hur högt reser sig Uluru över marken?",
+          "answers": ["248m", "348m", "448m", "548m"],
+          "correct": 1
+        },
+        {
+          "question": "För vilket urfolk är Uluru heligt?",
+          "answers": ["Maori", "Anangu", "Sami", "Inuit"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Versailles",
+      "nameEn": "Palace of Versailles",
+      "description": "Ett magnifikt kungligt palats utanför Paris",
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "lat": 48.8049,
+      "lng": 2.1204,
+      "continent": "Europa",
+      "country": "Frankrike",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vilken kung är mest förknippad med Versailles?",
+          "answers": ["Ludvig XIII", "Ludvig XIV", "Ludvig XV", "Ludvig XVI"],
+          "correct": 1
+        },
+        {
+          "question": "Vad är den mest kända salen?",
+          "answers": ["Spegelsalen", "Krigssalen", "Fredssalen", "Kungsalen"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Guggenheim Bilbao",
+      "nameEn": "Guggenheim Museum Bilbao",
+      "description": "Ett modernt konstmuseum med titanfasad i Bilbao",
+      "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800",
+      "lat": 43.2687,
+      "lng": -2.9340,
+      "continent": "Europa",
+      "country": "Spanien",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Vem designade museet?",
+          "answers": ["Frank Gehry", "Norman Foster", "Renzo Piano", "Zaha Hadid"],
+          "correct": 0
+        },
+        {
+          "question": "Vilket år invigdes det?",
+          "answers": ["1991", "1994", "1997", "2000"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Borobudur",
+      "nameEn": "Borobudur Temple",
+      "description": "Ett massivt buddhistiskt tempel på Java",
+      "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800",
+      "lat": -7.6079,
+      "lng": 110.2038,
+      "continent": "Asien",
+      "country": "Indonesien",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "På vilket århundrade byggdes det?",
+          "answers": ["600-talet", "800-talet", "1000-talet", "1200-talet"],
+          "correct": 1
+        },
+        {
+          "question": "Hur många nivåer har templet?",
+          "answers": ["6", "7", "8", "9"],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Victoria Falls",
+      "nameEn": "Victoria Falls",
+      "description": "Ett enormt vattenfall mellan Zambia och Zimbabwe",
+      "image": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800",
+      "lat": -17.9243,
+      "lng": 25.8572,
+      "continent": "Afrika",
+      "country": "Zimbabwe/Zambia",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Hur brett är vattenfallet?",
+          "answers": ["1088m", "1508m", "1708m", "2008m"],
+          "correct": 2
+        },
+        {
+          "question": "Vad kallas vattenfallet lokalt?",
+          "answers": ["Mosi-oa-Tunya", "Zambezi Falls", "Great Falls", "Thunder Falls"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Kremlin",
+      "nameEn": "Moscow Kremlin",
+      "description": "Ett befäst komplex i Moskvas hjärta",
+      "image": "https://images.unsplash.com/photo-1513326738677-b964603b136d?w=800",
+      "lat": 55.7520,
+      "lng": 37.6175,
+      "continent": "Europa",
+      "country": "Ryssland",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Hur många torn har Kreml?",
+          "answers": ["15", "20", "25", "30"],
+          "correct": 1
+        },
+        {
+          "question": "Vad betyder 'kreml' på ryska?",
+          "answers": ["Palats", "Fästning", "Stad", "Kyrka"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Arc de Triomphe",
+      "nameEn": "Arc de Triomphe",
+      "description": "Ett triumfbågsmonument i Paris",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
+      "lat": 48.8738,
+      "lng": 2.2950,
+      "continent": "Europa",
+      "country": "Frankrike",
+      "difficulty": "easy",
+      "questions": [
+        {
+          "question": "Vem beordrade byggandet av monumentet?",
+          "answers": ["Ludvig XIV", "Napoleon Bonaparte", "Charles de Gaulle", "Louis-Philippe"],
+          "correct": 1
+        },
+        {
+          "question": "Hur högt är monumentet?",
+          "answers": ["40m", "45m", "50m", "55m"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Shwedagon Pagoda",
+      "nameEn": "Shwedagon Pagoda",
+      "description": "En gyllene buddhistisk stupa i Yangon",
+      "image": "https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=800",
+      "lat": 16.7981,
+      "lng": 96.1496,
+      "continent": "Asien",
+      "country": "Myanmar",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Hur mycket guld täcker pagoden?",
+          "answers": ["20 ton", "40 ton", "60 ton", "80 ton"],
+          "correct": 2
+        },
+        {
+          "question": "Hur gammal sägs pagoden vara?",
+          "answers": ["500 år", "1000 år", "1500 år", "2500 år"],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Tikal",
+      "nameEn": "Tikal",
+      "description": "En forntida Maya-stad i Guatemalas djungel",
+      "image": "https://images.unsplash.com/photo-1502791451862-7bd8c1df43a7?w=800",
+      "lat": 17.2221,
+      "lng": -89.6236,
+      "continent": "Nordamerika",
+      "country": "Guatemala",
+      "difficulty": "hard",
+      "questions": [
+        {
+          "question": "Ungefär hur många strukturer finns i Tikal?",
+          "answers": ["1000", "3000", "5000", "10000"],
+          "correct": 1
+        },
+        {
+          "question": "Hur hög är den högsta pyramiden?",
+          "answers": ["47m", "57m", "65m", "75m"],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

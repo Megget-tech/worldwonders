@@ -1,0 +1,231 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.home-container {
+  max-width: 500px;
+  width: 100%;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.home h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #333;
+}
+
+.home h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #333;
+}
+
+.tagline {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.btn-large {
+  padding: 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: white;
+}
+
+.btn-create {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.btn-create:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-join {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.btn-join:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(240, 147, 251, 0.4);
+}
+
+.game-info {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.game-info h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.game-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.game-info li {
+  padding: 8px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-buttons button {
+  flex: 1;
+}
+
+/* ========== MOBILE RESPONSIVENESS ========== */
+
+@media (max-width: 768px) {
+  .home {
+    padding: 15px;
+  }
+
+  .home-container {
+    padding: 25px;
+  }
+
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .home h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .tagline {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .menu-buttons {
+    margin-bottom: 30px;
+  }
+
+  .btn-large {
+    padding: 18px;
+    font-size: 17px;
+    min-height: 60px;
+  }
+
+  .game-info {
+    padding: 15px;
+  }
+
+  .game-info h3 {
+    font-size: 16px;
+  }
+
+  .game-info li {
+    font-size: 13px;
+    padding: 6px 0;
+  }
+
+  .form-group input,
+  .form-group select {
+    padding: 14px;
+    font-size: 16px;
+    min-height: 50px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form-buttons button {
+    width: 100%;
+    min-height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    padding: 10px;
+  }
+
+  .home-container {
+    padding: 20px;
+  }
+
+  .home h1 {
+    font-size: 24px;
+  }
+
+  .home h2 {
+    font-size: 20px;
+  }
+
+  .btn-large {
+    padding: 16px;
+    font-size: 16px;
+  }
+}

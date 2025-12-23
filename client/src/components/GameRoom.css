@@ -1,0 +1,509 @@
+.game-room {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.lobby {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.room-code {
+  margin: 20px 0;
+  padding: 20px;
+  background: #f0f0f0;
+  border-radius: 8px;
+}
+
+.room-code h2 {
+  font-size: 32px;
+  margin: 10px 0;
+  letter-spacing: 4px;
+  font-family: monospace;
+}
+
+.players-list {
+  margin: 30px 0;
+  text-align: left;
+}
+
+.player-item {
+  padding: 10px;
+  margin: 5px 0;
+  background: #f8f8f8;
+  border-radius: 5px;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 2px solid #eee;
+}
+
+.round-info {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.timer {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: monospace;
+}
+
+.room-code-small {
+  font-size: 14px;
+  color: #666;
+}
+
+.game-content {
+  display: flex;
+  height: calc(100vh - 70px);
+}
+
+.wonder-info {
+  width: 350px;
+  padding: 20px;
+  background: white;
+  border-right: 2px solid #eee;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.wonder-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.wonder-description {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.continent-hint {
+  padding: 10px;
+  background: #22c55e;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.question-section {
+  margin: 15px 0;
+}
+
+.question-section h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.answer-btn {
+  padding: 12px;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.answer-btn:hover:not(:disabled) {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.answer-btn.selected {
+  border-color: #3b82f6;
+  background: #3b82f6;
+  color: white;
+}
+
+.answer-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.lifelines {
+  display: flex;
+  gap: 10px;
+}
+
+.lifeline-btn {
+  flex: 1;
+  padding: 10px;
+  background: #f59e0b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.lifeline-btn:hover:not(:disabled) {
+  background: #d97706;
+}
+
+.lifeline-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+}
+
+.waiting-message {
+  text-align: center;
+  padding: 15px;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
+
+.waiting-list {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.map-container {
+  flex: 1;
+  position: relative;
+}
+
+.results {
+  padding: 30px;
+  text-align: center;
+}
+
+.scores-panel {
+  width: 350px;
+  padding: 20px;
+  background: white;
+  overflow-y: auto;
+}
+
+.score-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin: 5px 0;
+  background: #f8f8f8;
+  border-radius: 6px;
+}
+
+.rank {
+  font-weight: bold;
+  font-size: 18px;
+  width: 40px;
+}
+
+.player-name {
+  flex: 1;
+}
+
+.score {
+  font-weight: bold;
+  color: #3b82f6;
+  font-size: 18px;
+}
+
+.submission-item {
+  padding: 10px;
+  margin: 5px 0;
+  background: #f8f8f8;
+  border-radius: 6px;
+}
+
+.submission-details {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.question-answer {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f0fdf4;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.final-results {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.final-scores {
+  margin: 30px 0;
+}
+
+.final-score-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin: 10px 0;
+  background: #f8f8f8;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.final-score-item.winner {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: white;
+  font-size: 22px;
+  padding: 20px;
+}
+
+.final-score-item .rank {
+  font-size: 24px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+}
+
+.btn-secondary {
+  background: #6b7280;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+/* ========== MOBILE RESPONSIVENESS ========== */
+
+@media (max-width: 768px) {
+  .lobby {
+    margin: 20px;
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  .room-code h2 {
+    font-size: 24px;
+    letter-spacing: 2px;
+  }
+
+  .game-header {
+    padding: 10px 15px;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .round-info {
+    font-size: 16px;
+  }
+
+  .timer {
+    font-size: 20px;
+  }
+
+  .room-code-small {
+    font-size: 12px;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Stack sidebar and map vertically on mobile */
+  .game-content {
+    flex-direction: column;
+    height: auto;
+    min-height: calc(100vh - 60px);
+  }
+
+  .wonder-info {
+    width: 100%;
+    max-height: 50vh;
+    border-right: none;
+    border-bottom: 2px solid #eee;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .wonder-image {
+    height: 150px;
+  }
+
+  .wonder-description {
+    font-size: 14px;
+  }
+
+  .question-section h4 {
+    font-size: 15px;
+  }
+
+  /* Larger touch targets for mobile */
+  .answer-btn {
+    padding: 15px;
+    font-size: 15px;
+    min-height: 50px;
+  }
+
+  .lifeline-btn {
+    padding: 12px;
+    font-size: 13px;
+    min-height: 48px;
+  }
+
+  .submit-btn {
+    padding: 18px;
+    font-size: 18px;
+    min-height: 54px;
+  }
+
+  .map-container {
+    height: 50vh;
+    min-height: 400px;
+  }
+
+  /* Results on mobile */
+  .results {
+    padding: 15px;
+  }
+
+  .scores-panel {
+    width: 100%;
+    max-height: 50vh;
+    border-right: none;
+    border-bottom: 2px solid #eee;
+  }
+
+  .score-item {
+    padding: 12px;
+  }
+
+  .submission-details {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .question-answer {
+    font-size: 14px;
+  }
+
+  /* Final results on mobile */
+  .final-results {
+    margin: 20px;
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  .final-score-item {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .final-score-item.winner {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+  .final-score-item .rank {
+    font-size: 20px;
+  }
+
+  /* Buttons on mobile */
+  .btn-primary,
+  .btn-secondary {
+    padding: 15px 25px;
+    font-size: 16px;
+    min-height: 50px;
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+/* Extra small phones */
+@media (max-width: 480px) {
+  .game-header {
+    padding: 8px 10px;
+  }
+
+  .round-info {
+    font-size: 14px;
+  }
+
+  .timer {
+    font-size: 18px;
+  }
+
+  .wonder-info {
+    padding: 10px;
+    max-height: 45vh;
+  }
+
+  .wonder-image {
+    height: 120px;
+  }
+
+  .wonder-description {
+    font-size: 13px;
+  }
+
+  .answer-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .lifeline-btn {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .map-container {
+    height: 55vh;
+  }
+
+  .room-code h2 {
+    font-size: 20px;
+  }
+}
